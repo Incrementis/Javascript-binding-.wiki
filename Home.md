@@ -35,5 +35,11 @@ console.log(emptyContext);
 ``` 
  :closed_book: After using _**bind**_ in the listing above, one could think that the bound method _**Filled**_ should be callable by e.g. `emptyContext.Filled();` or `emptyContext["Filled"];`, but it seems this not the case.
 
+The method _**bind**_ could find its usefulness in [Higher-order-functions](https://github.com/Incrementis/Javascript-higher-order-functions-/wiki) like the Javascript method [_**forEach**_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach). 
+
+An array of listings shall now follow:
+
+1.Listing - 
+
 
 STILL IN WORK!!
