@@ -55,14 +55,14 @@ var List =
 
 var newContent = [22, 44, 55, 66, 111];
 
-//1.Argument = function/method
+//1.Argument = callback function/method 
 //2.Argument = receiver
 newContent.forEach(List.Insert, List);
 
 //All "newContent" elements are now found in the "List" object
 console.log(List.Content);
 ``` 
-Even though forEach offers an optional receiver argument it is important to keep in mind that not all higher-order-functions. A solution should be presented in the next listing.
+Even though forEach offers an optional receiver argument it is important to keep in mind that not all higher-order-functions do. A solution should be presented in the next listing.
 ***
 
 **Listing 2 - _**forEach**_ - using a wrapper function to access receiver**
