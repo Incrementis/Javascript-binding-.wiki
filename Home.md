@@ -124,9 +124,16 @@ The user interaction part could look like the content as seen below by starting 
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-binding-/blob/master/wiki_images/Figure1.gif)
 
+
+* Clicking on a puzzle field will activate a stamp with a number on that field
+
+* 🅱️ utton "_GO_" checks if the stamps on the puzzle fields are set correctly
+
+* 🅱️ utton "_RESET_" resets all made stamps, so the player could beginn from start
+
+* When the puzzle fields are marked correctly the result will be shown in the web browser 
+
+
 To use the project just download the files and execute "**index.html**". Note that all files(folders "**wiki_images**" and "**PaintNET**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
 
 The "**PaintNet**" folder contains a .pdn file which can be opened and altered with [PaintNET](https://paint-net.en.softonic.com/) for simple picture editing.
-
-
-STILL IN WORK!!
