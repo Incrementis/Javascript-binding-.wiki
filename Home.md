@@ -136,4 +136,4 @@ The user interaction part could look like the content as seen below by starting 
 
 To use the project just download the files and execute "**index.html**". Note that all files(folders "**wiki_images**" and "**PaintNET**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
 
-The "**PaintNet**" folder contains a .pdn file which can be opened and altered with [PaintNET](https://paint-net.en.softonic.com/) for simple picture editing.
+The "**PaintNet**" folder contains .pdn files which can be opened and altered with [PaintNET](https://paint-net.en.softonic.com/) for simple picture editing.
